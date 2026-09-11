@@ -1,4 +1,4 @@
-# 🎮 Tic Tac Toe Pro (3-Color Modern Edition)
+# 🎮 Tic Tac Toe 
 
 A beautifully engineered, state-of-the-art Tic Tac Toe game with a disciplined **3-color dark aesthetic**, micro-interactions, responsive glassmorphism, Web Audio synthesized sounds & ambient music, and minimax AI.
 
